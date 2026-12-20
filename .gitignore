@@ -1,0 +1,6 @@
+*.exe
+*.o
+comptes.txt
+historique.txt
+releve_*.txt
+.vscode/
